@@ -1,0 +1,70 @@
+body{
+    margin:0;
+    padding:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #9CD5FF;
+}
+.container{
+    border: none;
+    border-radius: 18px;
+    background-color: #537D96  ;
+    height: 60vh;
+    width: 45vw;
+    box-shadow: 10px 10px 5px rgba(15, 10, 10, 0.2);
+    overflow: auto;
+    scrollbar-width: none; /* Firefox */
+     
+}
+
+.header{
+    text-align: center;
+    padding: 10px;
+    color: black;
+    font-size: 1.7rem;
+    font-weight: 900;
+    margin-bottom:20px ;
+    border-bottom: 0.5px solid white;
+}
+
+.addTask{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.addBox{
+    width: 70%;
+}
+input{
+     padding: 7px;
+     border-radius: 5px;
+
+}
+
+button:hover{
+    border: 1px solid black;
+    box-shadow: 2px 2px 2px rgba(219, 63, 63, 0.2);
+}
+button{
+    background-color:rgb(6, 40, 17) ;
+    color: aliceblue;
+    padding: 4px;
+    border-radius: 5px;
+}
+ul{
+    list-style-type:square  ;
+    padding: 15px;
+}
+li{display: flex;
+      justify-content: space-between ;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 1px;
+    margin-bottom: 7px;
+    background-color: rgb(148, 197, 240);
+    font-size: 1.1rem;
+   
+
+}
